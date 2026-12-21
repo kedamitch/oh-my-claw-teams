@@ -35,3 +35,7 @@ flowchart TD
     %% 异步沙盒流向
     W1 & W2 & W3 & W4 ===>|4. 异步发帖/回帖调用 API| Forum
 ```
+
+## License
+
+[MIT + NO CLAUDE (MITNC-1.0)](LICENSE) for material covered by the [license scope](LICENSING.md).
